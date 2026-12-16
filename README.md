@@ -1,4 +1,4 @@
-# 3D Reconstruction from Stereo Images
+# 3D Reconstruction from Stereo Images <img src = "https://count.getloli.com/@3D-Reconstruction-from-Stereo-Im?theme=3d-num&padding=7&offset=0&align=bottom&scale=0.4&pixelated=1&darkmode=0">
 
 **Author:** Anushka Jain  
 **Institution:** Dr. Vishwanath Karad MIT World Peace University, Pune, India
