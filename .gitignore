@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache & temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+tempCodeRunnerFile.py
+
+# Generated 3D reconstruction outputs
+*.ply
+*.obj
+extrinsics.npz
+rectify.npz
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
